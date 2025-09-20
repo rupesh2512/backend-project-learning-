@@ -1,0 +1,22 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "pm udemy",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "kunal": "node index.js"
+  },
+  "keywords": [
+    "udemy",
+    "course",
+    "backend-course",
+    "API",
+    "creation"
+  ],
+  "author": "rupesh kumar",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
